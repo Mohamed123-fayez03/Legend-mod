@@ -1,0 +1,47 @@
+{
+  "PlayerData": [
+    { "ID": 1001, "Forename": "Ronaldo", "Surname": "Nazario", "ClubID": 1, "OverallRating": 94, "Position": "ST", "Nationality": "Brazil" },
+    { "ID": 1002, "Forename": "Zinedine", "Surname": "Zidane", "ClubID": 1, "OverallRating": 93, "Position": "CAM", "Nationality": "France" },
+    { "ID": 1003, "Forename": "Cristiano", "Surname": "Ronaldo", "ClubID": 2, "OverallRating": 95, "Position": "LW", "Nationality": "Portugal" },
+    { "ID": 1004, "Forename": "Lionel", "Surname": "Messi", "ClubID": 3, "OverallRating": 96, "Position": "RW", "Nationality": "Argentina" },
+    { "ID": 1005, "Forename": "Ronaldinho", "Surname": "Gaucho", "ClubID": 3, "OverallRating": 92, "Position": "CAM", "Nationality": "Brazil" },
+    { "ID": 1006, "Forename": "Thierry", "Surname": "Henry", "ClubID": 8, "OverallRating": 91, "Position": "ST", "Nationality": "France" },
+    { "ID": 1007, "Forename": "Paolo", "Surname": "Maldini", "ClubID": 4, "OverallRating": 92, "Position": "CB", "Nationality": "Italy" },
+    { "ID": 1008, "Forename": "Andrea", "Surname": "Pirlo", "ClubID": 4, "OverallRating": 90, "Position": "CM", "Nationality": "Italy" },
+    { "ID": 1009, "Forename": "Alessandro", "Surname": "Del Piero", "ClubID": 5, "OverallRating": 91, "Position": "CF", "Nationality": "Italy" },
+    { "ID": 1010, "Forename": "Zlatan", "Surname": "Ibrahimovic", "ClubID": 4, "OverallRating": 90, "Position": "ST", "Nationality": "Sweden" },
+    { "ID": 1011, "Forename": "Arjen", "Surname": "Robben", "ClubID": 6, "OverallRating": 90, "Position": "RW", "Nationality": "Netherlands" },
+    { "ID": 1012, "Forename": "Franck", "Surname": "Ribery", "ClubID": 6, "OverallRating": 90, "Position": "LW", "Nationality": "France" },
+    { "ID": 1013, "Forename": "Dennis", "Surname": "Bergkamp", "ClubID": 8, "OverallRating": 89, "Position": "CF", "Nationality": "Netherlands" },
+    { "ID": 1014, "Forename": "Johan", "Surname": "Cruyff", "ClubID": 7, "OverallRating": 95, "Position": "CF", "Nationality": "Netherlands" },
+    { "ID": 1015, "Forename": "Kaka", "Surname": "", "ClubID": 4, "OverallRating": 91, "Position": "CAM", "Nationality": "Brazil" },
+    { "ID": 1016, "Forename": "Iker", "Surname": "Casillas", "ClubID": 1, "OverallRating": 90, "Position": "GK", "Nationality": "Spain" },
+    { "ID": 1017, "Forename": "Carles", "Surname": "Puyol", "ClubID": 3, "OverallRating": 89, "Position": "CB", "Nationality": "Spain" },
+    { "ID": 1018, "Forename": "Roberto", "Surname": "Carlos", "ClubID": 1, "OverallRating": 91, "Position": "LB", "Nationality": "Brazil" },
+    { "ID": 1019, "Forename": "George", "Surname": "Best", "ClubID": 2, "OverallRating": 92, "Position": "RW", "Nationality": "Northern Ireland" },
+    { "ID": 1020, "Forename": "Eric", "Surname": "Cantona", "ClubID": 2, "OverallRating": 90, "Position": "CF", "Nationality": "France" }
+  ],
+
+  "ClubData": [
+    { "ID": 1, "Name": "Real Madrid", "ShortName": "RMA" },
+    { "ID": 2, "Name": "Manchester United", "ShortName": "MUN" },
+    { "ID": 3, "Name": "Barcelona", "ShortName": "BAR" },
+    { "ID": 4, "Name": "AC Milan", "ShortName": "MIL" },
+    { "ID": 5, "Name": "Juventus", "ShortName": "JUV" },
+    { "ID": 6, "Name": "Bayern Munich", "ShortName": "BAY" },
+    { "ID": 7, "Name": "Ajax", "ShortName": "AJA" },
+    { "ID": 8, "Name": "Arsenal", "ShortName": "ARS" }
+  ],
+
+  "LeagueData": [
+    { "ID": 1, "Name": "Legends Super League" }
+  ],
+
+  "CupData": [
+    { "ID": 1, "Name": "Legends Champions Cup" }
+  ],
+
+  "StadiumData": [
+    { "ID": 1, "Name": "Legends Arena" }
+  ]
+}
